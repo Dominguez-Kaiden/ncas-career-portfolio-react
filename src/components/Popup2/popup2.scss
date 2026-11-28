@@ -1,0 +1,99 @@
+*, *::after, *::before
+{
+    box-sizing: border-box;
+}
+
+.modal2 
+{
+    position: fixed;
+    top: 130%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: 200ms ease-in-out;
+    border: 1px solid black;
+    border-radius: 10px;
+    z-index: 10;
+    background-color: white;
+    width: 500px;
+    max-width: 80%;
+}
+
+.modal.active2 
+{
+    transform: translate(-50%, -50%) scale(1);
+}
+
+
+.modal-header2 
+{
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+
+}
+
+.modal-header .title2 
+{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.modal-header .close-button2 
+{
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background: none;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.modal-body2 
+{
+    padding: 10px 15px;
+    font-size: 12px;
+}
+
+#overlay2 
+{
+    position: fixed;
+    opacity: 0;
+    transition: 200ms ease-in-out;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9;
+    background-color: none;
+    pointer-events: none;
+}
+
+#overlay.active2 
+{
+    opacity: 1;
+    pointer-events: all;
+}
+
+.button2 
+{
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 200%;
+    left: 48%;
+    padding: 20px 30px;
+
+    
+
+    
+    
+    
+    
+    
+
+        // adjusts with the scale of the page 
+    transform: translateX(-35%);
+}
