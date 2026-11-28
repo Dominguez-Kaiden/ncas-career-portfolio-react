@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/ncas-career-portfolio-react/static/css/main.ce1a17c2.css",
+    "main.js": "/ncas-career-portfolio-react/static/js/main.77de6ff8.js",
+    "static/js/453.15f6b29d.chunk.js": "/ncas-career-portfolio-react/static/js/453.15f6b29d.chunk.js",
+    "static/media/Dominguez Marble Sorter.mp4": "/ncas-career-portfolio-react/static/media/Dominguez Marble Sorter.3724f6f7d18885b707cf.mp4",
+    "static/media/Dominguez Resume.png": "/ncas-career-portfolio-react/static/media/Dominguez Resume.8fd06f9997cfeb509cc8.png",
+    "static/media/Dominguez Resume.pdf": "/ncas-career-portfolio-react/static/media/Dominguez Resume.4e8a6119cd2e6290ccc9.pdf",
+    "static/media/helvetica-neu.ttf": "/ncas-career-portfolio-react/static/media/helvetica-neu.8a19678078a6b21c8057.ttf",
+    "static/media/LaBelleAurore.woff2": "/ncas-career-portfolio-react/static/media/LaBelleAurore.a83c1c58fd7e43972e4a.woff2",
+    "static/media/OUTERwilds-Normal.otf": "/ncas-career-portfolio-react/static/media/OUTERwilds-Normal.3f708167825023d46d01.otf",
+    "static/media/CoolveticaRg-Regular.woff2": "/ncas-career-portfolio-react/static/media/CoolveticaRg-Regular.7d1f3b1dd46ad6557a17.woff2",
+    "index.html": "/ncas-career-portfolio-react/index.html",
+    "main.ce1a17c2.css.map": "/ncas-career-portfolio-react/static/css/main.ce1a17c2.css.map",
+    "main.77de6ff8.js.map": "/ncas-career-portfolio-react/static/js/main.77de6ff8.js.map",
+    "453.15f6b29d.chunk.js.map": "/ncas-career-portfolio-react/static/js/453.15f6b29d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ce1a17c2.css",
+    "static/js/main.77de6ff8.js"
+  ]
+}
